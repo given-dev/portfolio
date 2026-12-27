@@ -986,6 +986,108 @@ body {
 }
 
 /* ============================================
+   CERTIFICATIONS
+   ============================================ */
+.certifications {
+  background: var(--color-bg-alt);
+}
+
+.certs-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.cert-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 32px;
+  transition: var(--transition);
+  overflow: hidden;
+}
+
+.cert-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--color-card-shadow-hover);
+  border-color: var(--color-primary);
+}
+
+.cert-card--featured {
+  border-color: var(--color-primary);
+  background: linear-gradient(160deg, var(--color-primary-light), var(--color-bg-card) 60%);
+}
+
+.cert-badge {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  padding: 4px 12px;
+  background: var(--color-primary);
+  color: #ffffff;
+  border-radius: 100px;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.cert-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background: var(--color-primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+  color: var(--color-primary);
+}
+
+.cert-issuer {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+}
+
+.cert-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.cert-desc {
+  color: var(--color-text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.cert-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cert-tags span {
+  padding: 4px 10px;
+  background: var(--color-bg);
+  border: 1px solid var(--color-border-light);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--color-text-muted);
+}
+
+/* ============================================
    LEARNING JOURNEY
    ============================================ */
 .journey {
@@ -2000,6 +2102,10 @@ body {
     grid-template-columns: repeat(2, 1fr);
   }
 
+  .certs-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
   .hero-container {
     gap: 40px;
   }
@@ -2096,6 +2202,10 @@ body {
   }
 
   .blog-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .certs-grid {
     grid-template-columns: 1fr;
   }
 
